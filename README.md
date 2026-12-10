@@ -1,0 +1,1 @@
+Public JPEG derivatives of already published WakeWill blog cover images only. No credentials or private content.
